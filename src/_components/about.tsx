@@ -21,7 +21,7 @@ export default function About() {
           </p>
         </div>
         <Button
-          url="https://api.whatsapp.com/send?phone=5515981377486&text=Olá!+Gostaria+de+falar+com+um+especialista+da+GMD+Bus"
+          url="https://api.whatsapp.com/send?phone=5515996183121&text=Olá!+Gostaria+de+falar+com+um+especialista+da+GMD+Bus"
           label="Solicite uma Consultoria Gratuita"
           isPrimary
         />

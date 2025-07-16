@@ -73,7 +73,7 @@ export default function Maintenance() {
             ))}
           </div>
           <Button
-            url="https://api.whatsapp.com/send?phone=5515981377486&text=Olá!+Gostaria+de+falar+com+um+especialista+da+GMD+Bus"
+            url="https://api.whatsapp.com/send?phone=5515996183121&text=Olá!+Gostaria+de+falar+com+um+especialista+da+GMD+Bus"
             label="Entrar em Contato"
             isPrimary
           />
@@ -102,7 +102,7 @@ export default function Maintenance() {
               </div>
               <div className="px-2 md:px-6">
                 <Button
-                  url={`https://api.whatsapp.com/send?phone=5515981377486&text=${item.buttonText}`}
+                  url={`https://api.whatsapp.com/send?phone=5515996183121&text=${item.buttonText}`}
                   label={item.buttonLabel}
                   isPrimary
                 />

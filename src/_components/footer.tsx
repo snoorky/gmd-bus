@@ -84,7 +84,6 @@ export default function Footer() {
       <hr className="my-4" />
       <div className="md:flex md:gap-2">
         <p>© GMD Bus. Todos os direitos reservados.</p>
-        {/* <p>Desenvolvido por Snoorky Studio</p> */}
       </div>
     </footer>
   );

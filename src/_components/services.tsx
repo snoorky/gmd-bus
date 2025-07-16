@@ -76,7 +76,7 @@ export default function Services() {
               </div>
               <div className="px-2 md:px-6">
                 <Button
-                  url={`https://api.whatsapp.com/send?phone=5515981377486&text=${item.buttonText}`}
+                  url={`https://api.whatsapp.com/send?phone=5515996183121&text=${item.buttonText}`}
                   label={item.buttonLabel}
                   isPrimary
                 />
@@ -96,7 +96,7 @@ export default function Services() {
             </div>
             <div className="z-1">
               <Button
-                url="https://api.whatsapp.com/send?phone=5515981377486&text=Olá!+Gostaria+de+falar+com+um+especialista+da+GMD+Bus"
+                url="https://api.whatsapp.com/send?phone=5515996183121&text=Olá!+Gostaria+de+falar+com+um+especialista+da+GMD+Bus"
                 label="Iniciar Atendimento"
                 isPrimary
               />
